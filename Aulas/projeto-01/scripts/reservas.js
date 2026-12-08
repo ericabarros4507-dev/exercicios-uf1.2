@@ -23,13 +23,7 @@ const semReservas = document.querySelector("#sem-reservas");
 
 
 
-formulario.addEventListener(
-    "submit",
-    (evento) => {
-        evento.preventDefault();
 
-        console.log(`Nome:${campo.Nome.value}`);
-    });
 
     function validarNome(nome) {
         if (nome.trim (). length < 3) {
@@ -179,4 +173,4 @@ formulario.addEventListener(
                 return;
             }
             console.log ("Formulario enviado com sucesso!");
-           })
+           });

@@ -365,3 +365,4 @@ button.addEventListener("click",() =>{
     console.log("Loja aberto");
 });
 
+
